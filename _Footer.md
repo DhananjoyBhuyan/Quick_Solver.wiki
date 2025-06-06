@@ -1,1 +1,1 @@
-***--Dhananjoy Bhuyan(12-year-old Developer of QuickSolver, Knows python deeply and has made tons of programs in python)***
+.
